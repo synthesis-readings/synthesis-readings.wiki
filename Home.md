@@ -16,3 +16,6 @@ Another project to look at is SPIRAL. There is a [dedicated page](http://spiral.
 [This paper on SPIRAL](http://spiral.ece.cmu.edu:8080/pub-spiral/abstract.jsp?id=146) looks like a good place to start.
 These additional papers on [a compiler for linear algebra operations](http://spiral.ece.cmu.edu:8080/pub-spiral/abstract.jsp?id=248) and [Compiling Multigrid Methods](http://spiral.ece.cmu.edu:8080/pub-spiral/abstract.jsp?id=282) also look interesting.
 [This paper](http://spiral.ece.cmu.edu:8080/pub-spiral/abstract.jsp?id=109) describes ways of generalizing their techniques.
+
+There are a variety of other papers available about techniques for synthesis.
+[This one](http://pages.cs.wisc.edu/~aws/papers/cav13a.pdf) seems like a good starting point for reading.
