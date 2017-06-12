@@ -20,4 +20,4 @@ These additional papers on [a compiler for linear algebra operations](http://spi
 There are a variety of other papers available about techniques for synthesis.
 [This one](http://pages.cs.wisc.edu/~aws/papers/cav13a.pdf) seems like a good starting point for reading.
 
-These two [recent](http://research.cs.wisc.edu/vertical/papers/2013/pldi13-ilp-scheduler.pdf) [papers](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6235947) by Nowatzki also look interesting.
+These two [recent](http://research.cs.wisc.edu/vertical/papers/2013/pldi13-ilp-scheduler.pdf) [papers](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6235947) by Nowatzki and others also look interesting.
